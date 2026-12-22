@@ -11,10 +11,14 @@
             "id": "b761520a165bb432",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "_docs/teachings.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "teachings"
             }
           }
         ]
@@ -181,16 +185,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "48b3961cf5d0d892",
+  "active": "b761520a165bb432",
   "lastOpenFiles": [
     "docs/teachings/economic_history.md",
+    "_docs/teachings.md",
+    "docs/teachings/technological_innovation 1.md",
+    "docs/teachings/technological_innovation.md",
+    "_docs/teachings/innovation_policy/syllabus.md",
+    "docs/teachings/innovation_policy.md",
+    "docs/teachings",
+    "docs",
     "README.md",
     "_docs/teachings/economics_of_ai/Lec_1.md",
     "_docs/teachings/economics_of_ai/lectures.md",
-    "_docs/teachings.md",
-    "docs/teachings/technological_innovation.md",
-    "docs/teachings",
-    "docs",
     "_docs/teachings/digital_economy/syllabus.md",
     "_docs/teachings/digital_economy/lectures.md",
     "_docs/teachings/economics_of_ai/Lec_6.md",
@@ -215,7 +222,6 @@
     "assets/teachings/economic_history",
     "_docs/teachings/economic_history/lectures.md",
     "assets/teachings/technological_innovation/lectures/README.md",
-    "_docs/teachings/technological_innovation/lectures.md",
-    "assets/teachings/economics_of_ai/lectures/README.md"
+    "_docs/teachings/technological_innovation/lectures.md"
   ]
 }
