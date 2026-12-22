@@ -8,9 +8,8 @@ entries_layout: grid
 toc: true
 ---
 
-%%### Economics of AI
-<!-- TODO: 개설 학기/과정(경제학과, 교양, 프라임 등)이 확정되면 아래 항목을 알맞은 섹션으로 옮겨주세요 -->
-  * [Economics of AI](/docs/teachings/economics_of_ai/)%%
+%%### Economics of AI%%
+- %%[Economics of AI](/docs/teachings/economics_of_ai/)%%
 
 ### 방송대 경제학과
 - 1학기 
