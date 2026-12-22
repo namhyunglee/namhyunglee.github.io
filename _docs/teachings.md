@@ -8,8 +8,8 @@ entries_layout: grid
 toc: true
 ---
 
-%%### Economics of AI%%
-- %%[Economics of AI](/docs/teachings/economics_of_ai/)%%
+<!-- ### Economics of AI
+- [Economics of AI](/docs/teachings/economics_of_ai/) -->
 
 ### 방송대 경제학과
 - 1학기 
@@ -20,7 +20,7 @@ toc: true
   * [경제분석의 역사](/docs/teachings/history_of_economic_thought/)
   * [디지털 경제의 이해](/docs/teachings/digital_economy/)
   * [플랫폼 경제의 이해](/docs/teachings/platform_economy/)
-    
+
 ### 방송대 교양
 - 2학기 
   * [경제학의 이해](/docs/teachings/introduction_to_economics)

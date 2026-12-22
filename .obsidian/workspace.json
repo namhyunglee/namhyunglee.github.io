@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_docs/teachings/economics_of_ai/lectures.md",
+                "file": "_docs/teachings.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "lectures"
+              "title": "teachings"
             }
           }
         ]
@@ -187,10 +187,11 @@
   },
   "active": "b761520a165bb432",
   "lastOpenFiles": [
+    "_docs/teachings/economics_of_ai/syllabus.md",
+    "_docs/teachings.md",
+    "_docs/teachings/economics_of_ai/lectures.md",
     "_docs/teachings/economics_of_ai/lectures/Lec_1.md",
     "_docs/teachings/economics_of_ai/lectures/lecture_01.md",
-    "_docs/teachings/economics_of_ai/lectures.md",
-    "_docs/teachings.md",
     "_docs/teachings/digital_economy/syllabus.md",
     "_docs/teachings/digital_economy/lectures.md",
     "_docs/errata/inno-2024-textbook.md",
@@ -215,7 +216,6 @@
     "assets/teachings/technological_innovation/lectures",
     "assets/teachings/technological_innovation",
     "_docs/teachings/technological_innovation/lectures.md",
-    "assets/teachings/economics_of_ai/lectures/README.md",
-    "_docs/teachings/economics_of_ai/syllabus.md"
+    "assets/teachings/economics_of_ai/lectures/README.md"
   ]
 }
