@@ -10,9 +10,14 @@ toc: true
 
 ## 강의안 목록
 
-[« 강의 계획서로 돌아가기](/docs/teachings/economics_of_ai/)
+[« 강의 계획서로 돌아가기](/_docs/teachings/economics_of_ai/)
 
-- [Lecture 01. (제목)](/docs/teachings/economics_of_ai/lectures/lecture_01/)
+- [1강](/_docs/teachings/economics_of_ai/Lec_1)
+- [2강](/_docs/teachings/economics_of_ai/Lec_2)
+- [3강](/_docs/teachings/economics_of_ai/Lec_3)
+- [4강](/_docs/teachings/economics_of_ai/Lec_4)
+- [5강](/_docs/teachings/economics_of_ai/Lec_5)
+- [6강](/_docs/teachings/economics_of_ai/Lec_6)
 
 <!--
 새 강의를 추가할 때는:
