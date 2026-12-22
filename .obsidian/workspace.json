@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "2cdc7c77f345286c",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f1202fc3e36d15e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b761520a165bb432",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_docs/teachings/economics_of_ai/lectures.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "lectures"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ce05fc5a7811f167",
+    "type": "split",
+    "children": [
+      {
+        "id": "886f141cba3a0afe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "48b3961cf5d0d892",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "70f691f7aca85f3c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e87d82deb282ad4e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d77d724bc173c606",
+    "type": "split",
+    "children": [
+      {
+        "id": "a20a5715eae26f62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "92e7b91a04578d65",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "5b7fba8b5d2423d6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d30cbb48210778ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "fd1a58fd22f46110",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "993da1ce6b3ff5f2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b761520a165bb432",
+  "lastOpenFiles": [
+    "_docs/teachings/economics_of_ai/lectures/lecture_01.md",
+    "_docs/teachings/digital_economy/syllabus.md",
+    "_docs/teachings/digital_economy/lectures.md",
+    "_docs/errata/inno-2024-textbook.md",
+    "_docs/errata/ie-2025-textbook.md",
+    "_docs/errata/de-2025-textbook.md",
+    "assets/teachings/platform_economy/lectures/README.md",
+    "assets/teachings/platform_economy/lectures",
+    "assets/teachings/platform_economy",
+    "_docs/teachings/platform_economy/lectures.md",
+    "assets/teachings/digital_economy/lectures/README.md",
+    "assets/teachings/digital_economy/lectures",
+    "assets/teachings/digital_economy",
+    "assets/teachings/history_of_economic_thought/lectures/README.md",
+    "assets/teachings/history_of_economic_thought/lectures",
+    "assets/teachings/history_of_economic_thought",
+    "_docs/teachings/history_of_economic_thought/lectures.md",
+    "assets/teachings/economic_history/lectures/README.md",
+    "assets/teachings/economic_history/lectures",
+    "assets/teachings/economic_history",
+    "_docs/teachings/economic_history/lectures.md",
+    "assets/teachings/technological_innovation/lectures/README.md",
+    "assets/teachings/technological_innovation/lectures",
+    "assets/teachings/technological_innovation",
+    "_docs/teachings/technological_innovation/lectures.md",
+    "assets/teachings/economics_of_ai/lectures/README.md",
+    "_docs/teachings/economics_of_ai/lectures.md",
+    "_docs/teachings/economics_of_ai/syllabus.md"
+  ]
+}

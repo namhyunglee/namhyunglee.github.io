@@ -13,6 +13,10 @@ toc: true
 
 ##  Economic history of western world: a long-run economic growth and an evolution of financial institutions
 
+<!-- 강의안 공개 시 아래 주석을 해제하세요 -->
+<!-- ### 강의안
+전체 강의안 목록: [바로가기](/docs/teachings/economic_history/lectures/) -->
+
 ### 상세 강의 계획서
 
 2026 년 1학기 강의 계획서: [다운로드](https://drive.google.com/file/d/16Ud5irgfiKy0wvtTKlnP22ukXanUu5JT/view?usp=share_link){:target="_blank"}

@@ -13,6 +13,10 @@ toc: true
 
 ## Understanding Platform Economy
 
+<!-- 강의안 공개 시 아래 주석을 해제하세요 -->
+<!-- ### 강의안
+전체 강의안 목록: [바로가기](/docs/teachings/platform_economy/lectures/) -->
+
 ### 상세 강의 계획서
 
 2026년 2학기 강의 계획서: [다운로드](https://drive.google.com/file/d/19Xz_dB6zualWuItVsdFNHK_BCD3sZEAn/view){:target="_blank"}

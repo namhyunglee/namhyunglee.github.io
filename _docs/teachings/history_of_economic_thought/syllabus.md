@@ -13,6 +13,10 @@ toc: true
 
 ## History of Economic Analysis
 
+<!-- 강의안 공개 시 아래 주석을 해제하세요 -->
+<!-- ### 강의안
+전체 강의안 목록: [바로가기](/docs/teachings/history_of_economic_thought/lectures/) -->
+
 ### 상세 강의 계획서
 
 2026년 2학기 강의 계획서: [다운로드](https://drive.google.com/file/d/1mf25h0AkOF6TRPxRl539hvr4bT7vPy0I/view){:target="_blank"}
