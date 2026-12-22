@@ -11,14 +11,10 @@
             "id": "b761520a165bb432",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_docs/teachings.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "teachings"
+              "title": "New tab"
             }
           }
         ]
@@ -185,15 +181,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "b761520a165bb432",
+  "active": "48b3961cf5d0d892",
   "lastOpenFiles": [
-    "_docs/teachings/economics_of_ai/syllabus.md",
-    "_docs/teachings.md",
+    "docs/teachings/economic_history.md",
+    "README.md",
+    "_docs/teachings/economics_of_ai/Lec_1.md",
     "_docs/teachings/economics_of_ai/lectures.md",
-    "_docs/teachings/economics_of_ai/lectures/Lec_1.md",
-    "_docs/teachings/economics_of_ai/lectures/lecture_01.md",
+    "_docs/teachings.md",
+    "docs/teachings/technological_innovation.md",
+    "docs/teachings",
+    "docs",
     "_docs/teachings/digital_economy/syllabus.md",
     "_docs/teachings/digital_economy/lectures.md",
+    "_docs/teachings/economics_of_ai/Lec_6.md",
+    "_docs/teachings/economics_of_ai/syllabus.md",
+    "_docs/teachings/economics_of_ai/lectures/lecture_01.md",
     "_docs/errata/inno-2024-textbook.md",
     "_docs/errata/ie-2025-textbook.md",
     "_docs/errata/de-2025-textbook.md",
@@ -213,8 +215,6 @@
     "assets/teachings/economic_history",
     "_docs/teachings/economic_history/lectures.md",
     "assets/teachings/technological_innovation/lectures/README.md",
-    "assets/teachings/technological_innovation/lectures",
-    "assets/teachings/technological_innovation",
     "_docs/teachings/technological_innovation/lectures.md",
     "assets/teachings/economics_of_ai/lectures/README.md"
   ]
