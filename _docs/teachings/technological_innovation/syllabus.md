@@ -21,7 +21,7 @@ toc: true
 
 2027년 1학기 강의 계획서: [다운로드]( https://drive.google.com/file/d/1w5Y3qUKsGRvBfcaDStKyp-2HHs2JJcUB/view?usp=share_link){:target="_blank"}
 
-2027년 1학기 오리엔테이션 동영상: [클릭](){:target="_blank"} -→ 
+2027년 1학기 오리엔테이션 동영상: [클릭](){:target="_blank"} -->
 
 ### 강의 홈페이지
 

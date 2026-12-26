@@ -23,9 +23,9 @@ toc: true
 
 2027년 1학기 오리엔테이션 동영상: [클릭](){:target="_blank"}-->
 
-### 강의 홈페이지
+<!-- ### 강의 홈페이지
 
-[U-KNOU 캠퍼스, 서양경제사](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1231001&cntsId=KNOU1231){:target="_blank"}
+[U-KNOU 캠퍼스, 서양경제사](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1231001&cntsId=KNOU1231){:target="_blank"} -->
 
 ### 강의 개요
 

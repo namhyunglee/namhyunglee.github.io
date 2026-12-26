@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_docs/teachings.md",
+                "file": "_docs/teachings/innovation_policy/syllabus.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "teachings"
+              "title": "syllabus"
             }
           }
         ]
@@ -190,19 +190,19 @@
   },
   "active": "b761520a165bb432",
   "lastOpenFiles": [
-    "_docs/errata.md",
+    "_docs/teachings.md",
+    "_docs/teachings/innovation_policy/syllabus.md",
+    "_docs/teachings/digital_economy/syllabus.md",
+    "_docs/teachings/economic_history/syllabus.md",
     "_docs/teachings/technological_innovation_prime/syllabus.md",
     "_docs/teachings/technological_innovation/syllabus.md",
-    "_docs/teachings/economic_history/syllabus.md",
     "_docs/teachings/platform_economy/syllabus.md",
     "_docs/teachings/introduction_to_economics/syllabus.md",
-    "_docs/teachings/innovation_policy/syllabus.md",
     "_docs/teachings/history_of_economic_thought/syllabus.md",
-    "_docs/teachings/economic_history/lectures.md",
     "_docs/teachings/digital_economy_prime/syllabus.md",
+    "_docs/errata.md",
+    "_docs/teachings/economic_history/lectures.md",
     "_docs/teachings/digital_economy/lectures.md",
-    "_docs/teachings/digital_economy/syllabus.md",
-    "_docs/teachings.md",
     "_docs/teachings/technological_innovation.md",
     "docs/teachings/innovation_policy.md",
     "docs/teachings",

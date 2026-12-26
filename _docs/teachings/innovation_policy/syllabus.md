@@ -1,14 +1,11 @@
 ---
 type: default
-#layout: pages
 title: 과학기술 정책의 경제학적 접근 (MBA, 1학기)
 date: 2022-01-23
-permalink: /docs/teachings/innvoation_policy/
+permalink: /docs/teachings/innovation_policy/
 collection: teachings
 entries_layout: grid
 toc: true
-#parent: 강의
-#nav_order: 7
 ---
 
 ## Economics of science and technology policy
