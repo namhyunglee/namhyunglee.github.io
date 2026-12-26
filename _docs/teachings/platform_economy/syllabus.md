@@ -17,11 +17,11 @@ toc: true
 <!-- ### 강의안
 전체 강의안 목록: [바로가기](/docs/teachings/platform_economy/lectures/) -->
 
-### 상세 강의 계획서
+<!--### 상세 강의 계획서
 
 2026년 2학기 강의 계획서: [다운로드](https://drive.google.com/file/d/19Xz_dB6zualWuItVsdFNHK_BCD3sZEAn/view){:target="_blank"}
 
-2026년 2학기 오리엔테이션 동영상: [클릭](https://youtu.be/BnhK26mkfGQ){:target="_blank"} 
+2026년 2학기 오리엔테이션 동영상: [클릭](https://youtu.be/BnhK26mkfGQ){:target="_blank"}  -→ 
 
 
 <!-- ### 강의 홈페이지

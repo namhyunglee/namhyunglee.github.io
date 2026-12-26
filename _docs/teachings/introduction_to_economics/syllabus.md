@@ -13,11 +13,11 @@ toc: true
 
 ## Introduction to Economics
 
-### 상세 강의 계획서
+<!--### 상세 강의 계획서
 
 2026년 2학기 강의 계획서: [다운로드](https://drive.google.com/file/d/1ZfuWmsbDNj_VhHbhcKCDx28QEv9NpzI9/view){:target="_blank"}
 
-2026년 2학기 오리엔테이션 동영상: [클릭](https://youtu.be/iROsJz-x0Ks){:target="_blank"}
+2026년 2학기 오리엔테이션 동영상: [클릭](https://youtu.be/iROsJz-x0Ks){:target="_blank"} -->
 
 ### 강의 개요
 

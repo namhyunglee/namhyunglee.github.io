@@ -8,9 +8,6 @@ entries_layout: grid
 toc: true
 ---
 
-<!-- ### Economics of AI
-- [Economics of AI](/docs/teachings/economics_of_ai/) -->
-
 ### 방송대 경제학과
 - 1학기 
   * [기술 혁신의 경제학](/docs/teachings/technological_innovation/)
@@ -35,6 +32,9 @@ toc: true
 ### 방송대 경영대학원 MBA 경제정책전공
 - 1학기
   * [과학기술정책의 경제학적 접근](/docs/teachings/innovation_policy/)
+
+<!--### 모두의 AI
+- [Economics of AI](/docs/teachings/economics_of_ai/) -->
 
 ### K-MOOC
 - [게임이론을 이해하는 사회 현상](https://knougametheory.github.io/Lecture_Notes/)

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_docs/teachings/introduction_to_economics/syllabus.md",
+                "file": "_docs/teachings.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "syllabus"
+              "title": "teachings"
             }
           }
         ]
@@ -190,16 +190,24 @@
   },
   "active": "b761520a165bb432",
   "lastOpenFiles": [
-    "_docs/teachings/innovation_policy/syllabus.md",
+    "_docs/errata.md",
+    "_docs/teachings/technological_innovation_prime/syllabus.md",
+    "_docs/teachings/technological_innovation/syllabus.md",
+    "_docs/teachings/economic_history/syllabus.md",
+    "_docs/teachings/platform_economy/syllabus.md",
     "_docs/teachings/introduction_to_economics/syllabus.md",
+    "_docs/teachings/innovation_policy/syllabus.md",
+    "_docs/teachings/history_of_economic_thought/syllabus.md",
+    "_docs/teachings/economic_history/lectures.md",
+    "_docs/teachings/digital_economy_prime/syllabus.md",
+    "_docs/teachings/digital_economy/lectures.md",
+    "_docs/teachings/digital_economy/syllabus.md",
     "_docs/teachings.md",
+    "_docs/teachings/technological_innovation.md",
     "docs/teachings/innovation_policy.md",
     "docs/teachings",
     "docs",
-    "_docs/teachings/technological_innovation/syllabus.md",
-    "_docs/teachings/technological_innovation.md",
     "_docs/resources.md",
-    "_docs/teachings/digital_economy/syllabus.md",
     "_docs/errata/inno-2024-textbook.md",
     "_docs/errata/ie-2025-textbook.md",
     "_docs/errata/ie-2019-textbook.md",
@@ -210,18 +218,10 @@
     "docs/teachings/technological_innovation 1.md",
     "docs/teachings/technological_innovation.md",
     "README.md",
-    "_docs/teachings/digital_economy/lectures.md",
-    "_docs/teachings/economics_of_ai/Lec_6.md",
-    "_docs/teachings/economics_of_ai/syllabus.md",
-    "_docs/teachings/economics_of_ai/lectures/lecture_01.md",
-    "assets/teachings/platform_economy/lectures/README.md",
     "assets/teachings/platform_economy/lectures",
     "assets/teachings/platform_economy",
-    "_docs/teachings/platform_economy/lectures.md",
-    "assets/teachings/digital_economy/lectures/README.md",
     "assets/teachings/digital_economy/lectures",
     "assets/teachings/digital_economy",
-    "assets/teachings/history_of_economic_thought/lectures/README.md",
     "assets/teachings/history_of_economic_thought/lectures",
     "assets/teachings/history_of_economic_thought",
     "assets/teachings/economic_history/lectures",
