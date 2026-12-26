@@ -61,8 +61,9 @@ toc: true
 
 ### 강의 교재
 
-강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 [U-KNOU 캠퍼스, 기술혁신의 경제학](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1962001&cntsId=KNOU1962){:target="_blank"} 강의 자료실에 업로드된다.
+강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 LMS 과목 자료실에 업로드된다.
 
+<!-- 강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 [U-KNOU 캠퍼스, 기술혁신의 경제학](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1962001&cntsId=KNOU1962){:target="_blank"} 강의 자료실에 업로드된다. --> 
 
 ### 참고 도서
 
@@ -95,7 +96,7 @@ toc: true
 - 기술 변화와 국제무역
 - 기술 정책
 
-### 기타: 연습문제, 과제 관련 자료 등
+<!--  ### 기타: 연습문제, 과제 관련 자료 등
 [U-KNOU 캠퍼스, 기술혁신의 경제학](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1962001&cntsId=KNOU1962){:target="_blank"} 강의자료실에서 확인 가능하다.
 
 접속 방법
@@ -110,4 +111,4 @@ toc: true
 
 2. [U-KNOU 캠퍼스 홈페이지](https://ucampus.knou.ac.kr/){:target="_blank"} 로그인 
 → 학습목록에서 "기술혁신의 경제학" 선택
-→  '강의자료실' 선택
+→  '강의자료실' 선택 -->

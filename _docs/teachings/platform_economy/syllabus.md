@@ -56,7 +56,9 @@ toc: true
 
 ### 강의 교재
 
-강의안으로 수업을 진행하며, [U-KNOU 캠퍼스, 플랫폼 경제의 이해](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1716001&cntsId=KNOU1716){:target="_blank"} 자료실에 강의안 파일이 업로드 되어 있다.
+강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 LMS 과목 자료실에 업로드된다.
+
+<!--강의안으로 수업을 진행하며, [U-KNOU 캠퍼스, 플랫폼 경제의 이해](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1716001&cntsId=KNOU1716){:target="_blank"} 자료실에 강의안 파일이 업로드 되어 있다. -->
 
 ### 참고 도서
 
@@ -89,7 +91,7 @@ toc: true
 - 플랫폼과 노동: 이론
 - 플랫폼과 노동: 현실과 정책
 
-### 기타: 상세 강의계획서, 강의안, 연습문제, 과제 관련 자료 등
+<!--  ### 기타: 상세 강의계획서, 강의안, 연습문제, 과제 관련 자료 등
 U-KNOU 캠퍼스 홈페이지 과목 자료실에서 확인 가능
 
 접속 방법
@@ -104,4 +106,4 @@ U-KNOU 캠퍼스 홈페이지 과목 자료실에서 확인 가능
 
 2. [U-KNOU 캠퍼스 홈페이지](https://ucampus.knou.ac.kr/){:target="_blank"} 로그인  
 → 학습목록에서 "플랫폼 경제의 이해" 선택
-→  '강의자료실' 선택
+→  '강의자료실' 선택 -->

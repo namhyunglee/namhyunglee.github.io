@@ -50,7 +50,9 @@ toc: true
 
 ### 강의 교재
 
-강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 [U-KNOU 캠퍼스, 서양경제사](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1231001&cntsId=KNOU1231){:target="_blank"} 강의 자료실에 업로드된다.
+강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 LMS 과목 자료실에 업로드된다.
+
+<!-- 강의안으로 수업을 진행하며, 형성 평가 시작 시점에 맞춰 [U-KNOU 캠퍼스, 서양경제사](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1231001&cntsId=KNOU1231){:target="_blank"} 강의 자료실에 업로드된다. -->
 
 ### 참고 도서
 - 마크 코야마, 재러드 루빈/유강은 옮김, 부의 빅히스토리 -- 세상은 어떻게 부유해지는가, 윌북.
@@ -102,7 +104,7 @@ toc: true
 - 20세기 후반의 경제 성장과 복지국가
 - 세계화와 불평등 
 
-### 기타: 연습문제, 과제 관련 자료 등
+<!-- ### 기타: 연습문제, 과제 관련 자료 등
 
 [U-KNOU 캠퍼스, 서양경제사](https://ucampus.knou.ac.kr/ekp/user/course/initUCRCourse.sdo?sbjtId=KNOU1231001&cntsId=KNOU1231){:target="_blank"} 강의자료실에서 확인 가능하다.
 
@@ -118,4 +120,4 @@ toc: true
 
 2. [U-KNOU 캠퍼스 홈페이지](https://ucampus.knou.ac.kr/){:target="_blank"} 로그인  
    → 학습목록에서 "서양경제사" 선택
-   →  '강의자료실' 선택
+   →  '강의자료실' 선택 -->
