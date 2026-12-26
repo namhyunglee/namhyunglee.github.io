@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_docs/teachings/technological_innovation/syllabus.md",
+                "file": "_docs/teachings/introduction_to_economics/syllabus.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -190,7 +190,13 @@
   },
   "active": "b761520a165bb432",
   "lastOpenFiles": [
+    "_docs/teachings/innovation_policy/syllabus.md",
+    "_docs/teachings/introduction_to_economics/syllabus.md",
     "_docs/teachings.md",
+    "docs/teachings/innovation_policy.md",
+    "docs/teachings",
+    "docs",
+    "_docs/teachings/technological_innovation/syllabus.md",
     "_docs/teachings/technological_innovation.md",
     "_docs/resources.md",
     "_docs/teachings/digital_economy/syllabus.md",
@@ -203,10 +209,6 @@
     "docs/teachings/economic_history.md",
     "docs/teachings/technological_innovation 1.md",
     "docs/teachings/technological_innovation.md",
-    "_docs/teachings/innovation_policy/syllabus.md",
-    "docs/teachings/innovation_policy.md",
-    "docs/teachings",
-    "docs",
     "README.md",
     "_docs/teachings/digital_economy/lectures.md",
     "_docs/teachings/economics_of_ai/Lec_6.md",
@@ -222,8 +224,6 @@
     "assets/teachings/history_of_economic_thought/lectures/README.md",
     "assets/teachings/history_of_economic_thought/lectures",
     "assets/teachings/history_of_economic_thought",
-    "_docs/teachings/history_of_economic_thought/lectures.md",
-    "assets/teachings/economic_history/lectures/README.md",
     "assets/teachings/economic_history/lectures",
     "assets/teachings/economic_history"
   ]
